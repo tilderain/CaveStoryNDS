@@ -249,6 +249,8 @@ bool usebasepath = true;
 	{
 		conf.bBottomScreen = true;
 		lcdMainOnBottom();
+		powerOff(PM_BACKLIGHT_TOP);
+		powerOn(PM_BACKLIGHT_BOTTOM);
 	}
 
 	

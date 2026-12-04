@@ -78,7 +78,7 @@ LDFLAGS	=	-specs=ds_arm9.specs -g $(ARCH) $(LTO_FLAGS) -Wl,-Map,$(notdir $*.map)
 #---------------------------------------------------------------------------------
 # any extra libraries we wish to link with the project (order is important)
 #---------------------------------------------------------------------------------
-LIBS	:= 	-lfilesystem -lfat -ldswifi9 -lnds9 
+LIBS	:= 	-lfilesystem -lfat -ldswifi9 -lnds9
  
  
 #---------------------------------------------------------------------------------

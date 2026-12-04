@@ -769,6 +769,8 @@ BOOL Flip_SystemTask()
 			vramSetBankD(VRAM_D_LCD);
 			vramSetBankC(VRAM_C_SUB_BG);
 			REG_DISPCAPCNT = DCAP_BANK(3) | DCAP_ENABLE | DCAP_SIZE(3);
+			powerOff(PM_BACKLIGHT_BOTTOM);
+			powerOn(PM_BACKLIGHT_TOP);
 		}
 		else
 		{
@@ -776,6 +778,8 @@ BOOL Flip_SystemTask()
 			vramSetBankC(VRAM_C_LCD);
 			vramSetBankD(VRAM_D_SUB_SPRITE);
 			REG_DISPCAPCNT = DCAP_BANK(2) | DCAP_ENABLE | DCAP_SIZE(3);
+			powerOff(PM_BACKLIGHT_TOP);
+			powerOn(PM_BACKLIGHT_BOTTOM);
 		}
 #endif
 
