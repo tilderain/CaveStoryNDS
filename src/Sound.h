@@ -83,7 +83,7 @@ enum SoundEffectNames
 	// To be continued
 };
 
-enum SoundMode_
+enum SoundMode
 {
 	SOUND_MODE_PLAY_LOOP = -1,
 	SOUND_MODE_STOP = 0,
